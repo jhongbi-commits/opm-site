@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPM — Operação, Produtividade e Mão de Obra</title>
+<meta name="claude:search" content="Site institucional da OPM, empresa de mão de obra terceirizada, gestão à vista, consultoria em produtividade, elétrica e limpeza para galpões e fábricas. O visitante explora os serviços com animações interativas e controla uma demonstração de vídeo wall com 8 TVs de indicadores por um celular, com drill-down e alertas por IA. Visual escuro azul-marinho com laranja, estilo landing page corporativa moderna.">
+
+<meta name="description" content="Mão de obra terceirizada, gestão à vista com painéis de indicadores, consultoria em processos e produtividade, elétrica, manutenção e limpeza para galpões, fábricas e empresas.">
+<meta name="theme-color" content="#0B1733">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Ícones ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M19 3v4M17 5h4"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
+    <symbol id="i-phone-d" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+    <symbol id="i-pie" viewBox="0 0 24 24"><path d="M21.2 15.9A10 10 0 1 1 8 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><path d="M12 20h.01"/></symbol>
+  </defs>
+</svg>
+
+<!-- Logo reutilizável -->
+<template id="logo-mark">
+  <svg class="logo-mark" viewBox="0 0 110 100" aria-hidden="true">
+    <defs>
+      <linearGradient id="lg-or" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E4521B"/><stop offset="1" stop-color="#FF9A3C"/></linearGradient>
+      <linearGradient id="lg-bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2D6BC4"/><stop offset="1" stop-color="#16376E"/></linearGradient>
+      <linearGradient id="lg-ar" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2D6BC4"/><stop offset=".45" stop-color="#8A5A6A"/><stop offset="1" stop-color="#FF8A2E"/></linearGradient>
+    </defs>
+    <path class="lm-or" d="M20.6 72 A34 34 0 0 1 71.9 29" fill="none" stroke="url(#lg-or)" stroke-width="13" stroke-linecap="butt"/>
+    <path class="lm-bl" d="M80.8 40.6 A34 34 0 0 1 33 84.4" fill="none" stroke="url(#lg-bl)" stroke-width="13" stroke-linecap="butt"/>
+    <path class="lm-ar" d="M10 94 L42 62 L53 72 L86 39" fill="none" stroke="url(#lg-ar)" stroke-width="10" stroke-linejoin="miter"/>
+    <path class="lm-hd" d="M78 23 L104 14 L95 40 Z" fill="#FF8A2E"/>
+  </svg>
+</template>
+
+<!-- ===== Preloader ===== -->
+<div class="preloader" id="preloader">
+  <div class="pl-inner">
+    <div class="pl-logo" data-logo></div>
+    <div class="pl-word">PM</div>
+  </div>
+  <div class="pl-bar"><span></span></div>
+  <div class="pl-tag">Operação • Produtividade • Mão de obra</div>
+</div>
+
+<div class="cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"><span></span></div></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<!-- ===== Header ===== -->
+<header class="header" id="header">
+  <div class="container header-in">
+    <a href="#topo" class="brand" aria-label="OPM — início">
+      <span data-logo></span><span class="brand-word">PM</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#quem-somos">Quem somos</a>
+      <a href="#mao-de-obra">Mão de obra</a>
+      <a href="#painel">Painel de indicadores</a>
+      <a href="#consultoria">Consultoria</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#metodo">Como trabalhamos</a>
+    </nav>
+    <a href="#contato" class="btn btn-orange btn-sm" data-magnetic>Fale com a gente</a>
+    <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- ===== HERO ===== -->
+<section class="hero dark" id="hero">
+  <canvas class="hero-canvas" id="heroCanvas"></canvas>
+  <div class="hero-glow"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow" data-reveal><span class="pulse"></span> Soluções para galpões, CDs, fábricas e empresas</div>
+      <h1 class="hero-title" data-split>Mais gente certa, mais controle e <em>mais resultado</em> na sua operação.</h1>
+      <p class="hero-sub" data-reveal style="--d:.5s">Mão de obra terceirizada, gestão à vista com painéis de indicadores em tempo real e consultoria em processos. Tudo com método, planejamento e metas acompanhadas de perto.</p>
+      <div class="hero-ctas" data-reveal style="--d:.65s">
+        <a href="#servicos" class="btn btn-orange" data-magnetic>Conheça os serviços <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#painel" class="btn btn-ghost" data-magnetic><span class="live-dot"></span> Ver o painel ao vivo</a>
+      </div>
+      <div class="hero-pillars" data-reveal style="--d:.8s">
+        <div><b>O</b>peração</div><i></i><div><b>P</b>rodutividade</div><i></i><div><b>M</b>ão de obra</div>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="hv-frame" data-depth="0.4">
+        <img src="assets/img/operacao-galpao.jpg" alt="Equipe OPM em operação dentro de um galpão logístico">
+        <div class="hv-scan"></div>
+      </div>
+      <div class="chip chip-a glass" data-depth="1.2">
+        <div class="chip-ic or"><svg class="ic"><use href="#i-trend"/></svg></div>
+        <div><small>Produtividade</small><strong data-live-num="104" data-suffix="%">104%</strong></div>
+        <span class="tag up">▲ 6 pts</span>
+      </div>
+      <div class="chip chip-b glass" data-depth="0.9">
+        <div class="chip-ic bl"><svg class="ic"><use href="#i-users"/></svg></div>
+        <div><small>Equipe no turno</small><strong>74<span class="muted">/74</span></strong></div>
+      </div>
+      <div class="chip chip-c glass" data-depth="1.6">
+        <small>Hora a hora · Separação</small>
+        <svg viewBox="0 0 160 46" class="spark"><polyline points="0,38 16,34 32,36 48,26 64,28 80,18 96,22 112,12 128,14 144,6 160,8" fill="none" stroke="#FF8A2E" stroke-width="2.5" stroke-linejoin="round"/><line x1="0" y1="20" x2="160" y2="20" stroke="#ffffff55" stroke-dasharray="4 4"/></svg>
+      </div>
+      <div class="chip chip-d glass" data-depth="1">
+        <div class="chip-ic ai"><svg class="ic"><use href="#i-bell"/></svg></div>
+        <div><small>Alerta IA · enviado ao líder</small><strong class="sm">Divergência na rua 14</strong></div>
+      </div>
+    </div>
+  </div>
+  <a href="#marquee" class="scroll-hint" aria-label="Rolar"><span></span></a>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" id="marquee" aria-hidden="true">
+  <div class="mq-track">
+    <span>Melhoria contínua</span><b>✦</b><span>Inovação nos processos</span><b>✦</b><span>Gestão por indicadores</span><b>✦</b><span>Compromisso com prazos</span><b>✦</b><span>Equipe pronta no turno</span><b>✦</b>
+    <span>Melhoria contínua</span><b>✦</b><span>Inovação nos processos</span><b>✦</b><span>Gestão por indicadores</span><b>✦</b><span>Compromisso com prazos</span><b>✦</b><span>Equipe pronta no turno</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ===== QUEM SOMOS ===== -->
+<section class="section light" id="quem-somos">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker" data-reveal>01 · Quem somos</span>
+      <h2 data-split>Nascemos no chão da operação. <em>Por isso falamos a sua língua.</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <p class="lead">A OPM é uma empresa de <strong>Operação, Produtividade e Mão de Obra</strong>. Reunimos gente preparada, processos bem desenhados e indicadores à vista para que a sua operação entregue mais, com menos surpresa.</p>
+        <p>Viemos da rotina de centros de distribuição: recebimento, armazenagem, separação, expedição e transporte. Sabemos o que acontece quando falta gente no turno, quando a meta escapa às 15h e quando ninguém enxerga a divergência a tempo. Foi para resolver isso que a OPM foi criada.</p>
+        <ul class="about-list">
+          <li><svg class="ic"><use href="#i-check"/></svg> Planejamento antes da execução</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Metas combinadas e acompanhadas com você</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Tecnologia própria de gestão à vista</li>
+        </ul>
+      </div>
+      <div class="opm-letters" data-reveal style="--d:.15s">
+        <div class="ol active" data-ol>
+          <span class="ol-letter">O</span>
+          <div class="ol-body"><h3>Operação</h3><p>Assumimos frentes inteiras ou reforçamos a sua equipe. O fluxo roda do recebimento à expedição, com rotina, padrão e responsável definido.</p><span class="ol-tag">Do recebimento à expedição</span></div>
+        </div>
+        <div class="ol" data-ol>
+          <span class="ol-letter">P</span>
+          <div class="ol-body"><h3>Produtividade</h3><p>Medimos, redesenhamos e padronizamos. Indicadores na tela e campanhas que engajam a equipe para ganhar produtividade de verdade.</p><span class="ol-tag">Medir · Melhorar · Sustentar</span></div>
+        </div>
+        <div class="ol" data-ol>
+          <span class="ol-letter">M</span>
+          <div class="ol-body"><h3>Mão de obra</h3><p>Pessoas selecionadas e treinadas para cada função, com reposição rápida e escala flexível para acompanhar os seus picos.</p><span class="ol-tag">Gente certa, no turno certo</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" data-reveal>
+      <div class="stat"><strong><span data-count="3">0</span></strong><span>modelos de contratação de mão de obra</span></div>
+      <div class="stat"><strong><span data-count="8">0</span>+</strong><span>TVs sincronizadas por painel, controladas pelo celular</span></div>
+      <div class="stat"><strong><span data-count="24">0</span>/7</strong><span>monitoramento de indicadores e alertas por IA</span></div>
+      <div class="stat"><strong><span data-count="4">0</span></strong><span>etapas de método, do diagnóstico ao acompanhamento</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVIÇOS (VISÃO GERAL) ===== -->
+<section class="section dark services" id="servicos">
+  <div class="container">
+    <div class="sec-head center">
+      <span class="kicker" data-reveal>02 · O que fazemos</span>
+      <h2 data-split>Um parceiro para <em>toda a operação.</em></h2>
+      <p class="sec-sub" data-reveal>Passe o mouse e explore. Cada frente pode ser contratada sozinha ou combinada com as outras.</p>
+    </div>
+    <div class="svc-grid">
+      <a href="#mao-de-obra" class="svc spot big" data-tilt data-reveal>
+        <span class="svc-num">01</span>
+        <div class="svc-ic"><svg class="ic"><use href="#i-users"/></svg></div>
+        <span class="badge">Principal serviço</span>
+        <h3>Mão de obra terceirizada</h3>
+        <p>Diárias, contratação por produção ou gestão completa do processo. Você escolhe como contratar.</p>
+        <span class="svc-more">Explorar <svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#painel" class="svc spot big" data-tilt data-reveal style="--d:.08s">
+        <span class="svc-num">02</span>
+        <div class="svc-ic"><svg class="ic"><use href="#i-tv"/></svg></div>
+        <span class="badge badge-live"><span class="live-dot"></span> Destaque</span>
+        <h3>Gestão à vista e painel de indicadores</h3>
+        <p>Vídeo wall com várias TVs, controle pelo celular, drill-down sincronizado, Power BI e alertas por IA.</p>
+        <span class="svc-more">Ver demonstração <svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#consultoria" class="svc spot" data-tilt data-reveal style="--d:.16s">
+        <span class="svc-num">03</span>
+        <div class="svc-ic"><svg class="ic"><use href="#i-chart"/></svg></div>
+        <h3>Consultoria em processos e produtividade</h3>
+        <p>Campanhas, medição de processos, desenho e implantação, projetos e Kaizen.</p>
+        <span class="svc-more">Explorar <svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#facilities" class="svc spot" data-tilt data-reveal style="--d:.24s">
+        <span class="svc-num">04</span>
+        <div class="svc-ic"><svg class="ic"><use href="#i-zap"/></svg></div>
+        <h3>Elétrica e manutenção</h3>
+        <p>Iluminação, quadros, ar-condicionado e chamados do dia a dia.</p>
+        <span class="svc-more">Explorar <svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#facilities" class="svc spot" data-tilt data-reveal style="--d:.32s">
+        <span class="svc-num">05</span>
+        <div class="svc-ic"><svg class="ic"><use href="#i-sparkle"/></svg></div>
+        <h3>Limpeza e conservação</h3>
+        <p>Equipes para galpões, fábricas, escritórios e lojas.</p>
+        <span class="svc-more">Explorar <svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MÃO DE OBRA ===== -->
+<section class="section light" id="mao-de-obra">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker" data-reveal>03 · Nosso principal serviço</span>
+      <h2 data-split>Mão de obra terceirizada. <em>Você escolhe como contratar.</em></h2>
+    </div>
+
+    <div class="mo-grid">
+      <div class="mo-tabs" role="tablist" data-reveal>
+        <button class="mo-tab active" data-mo="0" role="tab">
+          <span class="mo-n">01</span>
+          <span class="mo-t"><strong>Diárias operacionais</strong><small>Você diz quantas pessoas precisa e nós colocamos a equipe pronta no turno.</small><em>Pagamento por diária</em></span>
+        </button>
+        <button class="mo-tab" data-mo="1" role="tab">
+          <span class="mo-n">02</span>
+          <span class="mo-t"><strong>Contratação por produção</strong><small>Você paga pelo que é produzido, não pelas horas.</small><em>Pagamento por peça ou caixa</em></span>
+        </button>
+        <button class="mo-tab" data-mo="2" role="tab">
+          <span class="mo-n">03</span>
+          <span class="mo-t"><strong>Gestão completa do processo</strong><small>Assumimos o processo de ponta a ponta: equipe, gestão e metas.</small><em>Pagamento por processo</em></span>
+        </button>
+      </div>
+
+      <div class="mo-stage" data-reveal style="--d:.12s">
+        <!-- 01 Diárias -->
+        <div class="mo-panel active" data-panel="0">
+          <div class="mo-ph">
+            <h3>Monte a sua equipe do turno</h3>
+            <p>Arraste e veja a equipe se formar. Nós cuidamos da seleção, do treinamento e da reposição.</p>
+          </div>
+          <div class="shift-chips">
+            <button class="chip-btn active" data-shift="1º turno · 06h">1º turno</button>
+            <button class="chip-btn" data-shift="2º turno · 14h">2º turno</button>
+            <button class="chip-btn" data-shift="3º turno · 22h">3º turno</button>
+          </div>
+          <div class="range-wrap">
+            <input type="range" min="1" max="60" value="24" id="crewRange" aria-label="Quantidade de pessoas">
+            <div class="range-out"><strong id="crewOut">24</strong> pessoas</div>
+          </div>
+          <div class="crew" id="crew"></div>
+          <div class="mo-foot">
+            <span><svg class="ic"><use href="#i-check"/></svg> Equipe confirmada para o <b id="shiftOut">1º turno · 06h</b></span>
+            <span><svg class="ic"><use href="#i-refresh"/></svg> Faltou alguém? Repomos rápido.</span>
+          </div>
+        </div>
+
+        <!-- 02 Produção -->
+        <div class="mo-panel" data-panel="1">
+          <div class="mo-ph">
+            <h3>Pague pelo que sai da linha</h3>
+            <p>Cada caixa ou peça produzida entra na conta. Sem hora parada na sua fatura.</p>
+          </div>
+          <div class="conveyor" id="conveyor">
+            <div class="belt"></div>
+            <div class="boxes" id="boxes"></div>
+            <div class="scanner"><span></span></div>
+          </div>
+          <div class="prod-stats">
+            <div><small>Produzido no turno</small><strong id="prodCount">0</strong><span>caixas</span></div>
+            <div><small>Ritmo atual</small><strong id="prodRate">0</strong><span>cx/hora</span></div>
+            <div class="hl"><small>Você paga por</small><strong id="prodPay">0</strong><span>unidades entregues</span></div>
+          </div>
+        </div>
+
+        <!-- 03 Gestão completa -->
+        <div class="mo-panel" data-panel="2">
+          <div class="mo-ph">
+            <h3>Nós assumimos. Você acompanha o resultado.</h3>
+            <p>Equipe, liderança, rotina, indicadores e metas sob responsabilidade da OPM.</p>
+          </div>
+          <div class="flow" id="flow">
+            <div class="fnode"><div class="fn-ic"><svg class="ic"><use href="#i-users"/></svg></div><strong>Equipe</strong><small>Seleção, treino e escala</small></div>
+            <div class="fline"><span></span></div>
+            <div class="fnode"><div class="fn-ic"><svg class="ic"><use href="#i-calendar"/></svg></div><strong>Gestão</strong><small>Liderança e rotina diária</small></div>
+            <div class="fline"><span></span></div>
+            <div class="fnode"><div class="fn-ic"><svg class="ic"><use href="#i-target"/></svg></div><strong>Metas</strong><small>Combinadas com você</small></div>
+            <div class="fline"><span></span></div>
+            <div class="fnode res"><div class="fn-ic"><svg class="ic"><use href="#i-trend"/></svg></div><strong>Resultado</strong><small>Medido e reportado</small></div>
+          </div>
+          <div class="sla">
+            <div><span>Aderência ao plano</span><div class="bar"><i style="--w:96%"></i></div><b>96%</b></div>
+            <div><span>Meta de produtividade</span><div class="bar"><i style="--w:104%"></i></div><b>104%</b></div>
+            <div><span>Presença da equipe</span><div class="bar"><i style="--w:98%"></i></div><b>98%</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="why">
+      <div class="why-img" data-reveal data-tilt>
+        <img src="assets/img/equipe-campo.jpg" alt="Equipe de operação logística com coletes e coletor de dados">
+        <div class="why-badge glass-light"><strong>Equipe pronta</strong><span>selecionada e treinada para a sua operação</span></div>
+      </div>
+      <div class="why-cards">
+        <h3 class="why-title" data-reveal>Por que contratar a OPM</h3>
+        <div class="wc spot-light" data-reveal style="--d:.05s"><span class="wc-ic"><svg class="ic"><use href="#i-shield"/></svg></span><div><strong>Equipe pronta e treinada</strong><p>Profissionais selecionados e treinados para a sua operação.</p></div></div>
+        <div class="wc spot-light" data-reveal style="--d:.1s"><span class="wc-ic"><svg class="ic"><use href="#i-refresh"/></svg></span><div><strong>Reposição rápida</strong><p>Faltou alguém? Repomos rápido para o turno não parar.</p></div></div>
+        <div class="wc spot-light" data-reveal style="--d:.15s"><span class="wc-ic"><svg class="ic"><use href="#i-layers"/></svg></span><div><strong>Escala flexível</strong><p>Aumente ou reduza a equipe conforme a demanda e os picos.</p></div></div>
+        <div class="wc spot-light" data-reveal style="--d:.2s"><span class="wc-ic"><svg class="ic"><use href="#i-chart"/></svg></span><div><strong>Gestão por indicadores</strong><p>Acompanhamos produtividade, presença e metas junto com você.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PAINEL ===== -->
+<section class="section dark painel" id="painel">
+  <div class="painel-bg"></div>
+  <div class="container">
+    <div class="sec-head center">
+      <span class="kicker" data-reveal>04 · Gestão à vista e indicadores</span>
+      <h2 data-split>A sua operação inteira na parede. <em>Comandada da palma da mão.</em></h2>
+      <p class="sec-sub" data-reveal>O <strong>OPM Vision</strong> transforma TVs em uma central de controle operacional. Indicadores de recebimento, armazenagem, separação, expedição, transporte e divergências, todos em tempo real. Use o controle abaixo e veja na prática.</p>
+    </div>
+
+    <div class="demo" id="demo">
+      <div class="demo-top">
+        <div class="crumb" id="crumb"><span class="crumb-ic"><svg class="ic"><use href="#i-tv"/></svg></span><b>Visão geral</b><span class="crumb-sep">/</span><span id="crumbSub">8 TVs · todas as áreas</span></div>
+        <div class="demo-status"><span class="live-dot"></span><span id="demoClock">--:--:--</span><span class="sep">·</span><span id="syncTxt">8/8 TVs sincronizadas</span></div>
+      </div>
+
+      <div class="demo-body">
+        <div class="wall-wrap">
+          <div class="wall" id="wall"></div>
+          <div class="wall-sweep" id="wallSweep"></div>
+          <div class="wall-floor"></div>
+          <div class="ops-row">
+            <div class="ops-card">
+              <div class="ops-h"><svg class="ic"><use href="#i-box"/></svg> TVs espalhadas pela operação <span>acompanhadas pela central</span></div>
+              <div class="floor" id="floor"></div>
+            </div>
+            <div class="ops-card">
+              <div class="ops-h"><svg class="ic"><use href="#i-clock"/></svg> Registro de comandos e alertas</div>
+              <ul class="log" id="log"></ul>
+            </div>
+          </div>
+        </div>
+
+        <aside class="remote" id="remote">
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen">
+              <div class="ph-status"><span id="phClock">20:15</span><span class="ph-icons"><svg class="ic"><use href="#i-wifi"/></svg> 5G</span></div>
+              <div class="ph-head">
+                <div><small>OPM Vision</small><strong>Controle do painel</strong></div>
+                <span class="ph-conn"><span class="live-dot"></span>8 TVs</span>
+              </div>
+              <div class="ph-notif" id="phNotif"></div>
+              <div class="ph-label">Enviar para todas as TVs</div>
+              <div class="ph-grid" id="phGrid"></div>
+              <div class="ph-label">Modos</div>
+              <div class="ph-modes">
+                <button class="ph-mode" data-mode="bi"><svg class="ic"><use href="#i-pie"/></svg> Power BI</button>
+                <button class="ph-mode" data-mode="rotate"><svg class="ic"><use href="#i-refresh"/></svg> Rotação</button>
+              </div>
+              <div class="ph-auto" id="phAuto"><span class="live-dot"></span> Demonstração automática · toque para controlar</div>
+            </div>
+          </div>
+          <div class="remote-hint">Toque em uma área e todas as TVs fazem o <b>drill-down</b> juntas.</div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat spot" data-reveal><div class="feat-ic"><svg class="ic"><use href="#i-phone-d"/></svg></div><h3>Controle remoto no celular ou tablet</h3><p>Troque o que aparece em cada TV de onde estiver, sem computador, sem cabo, sem pedir para ninguém.</p></div>
+      <div class="feat spot" data-reveal style="--d:.06s"><div class="feat-ic"><svg class="ic"><use href="#i-layers"/></svg></div><h3>Drill-down sincronizado</h3><p>A separação deu problema? Um toque e todas as TVs passam a mostrar só o detalhe da separação, por turno, rua e operador.</p></div>
+      <div class="feat spot" data-reveal style="--d:.12s"><div class="feat-ic"><svg class="ic"><use href="#i-pie"/></svg></div><h3>Integração com Power BI</h3><p>Relatórios do Power BI direto nas TVs, lado a lado com os indicadores operacionais, sem trocar de tela.</p></div>
+      <div class="feat spot" data-reveal style="--d:.18s"><div class="feat-ic"><svg class="ic"><use href="#i-tv"/></svg></div><h3>TVs espalhadas pela operação</h3><p>Docas, ruas, linhas e salas de liderança, cada uma com a informação certa. A central acompanha e monitora tudo.</p></div>
+      <div class="feat spot" data-reveal style="--d:.24s"><div class="feat-ic"><svg class="ic"><use href="#i-cpu"/></svg></div><h3>IA que lê os dados</h3><p>A inteligência artificial monitora estoque, ritmo e prazos o tempo inteiro e aponta divergências antes que virem problema.</p></div>
+      <div class="feat spot" data-reveal style="--d:.3s"><div class="feat-ic"><svg class="ic"><use href="#i-bell"/></svg></div><h3>Alertas no celular dos líderes</h3><p>O alerta chega no celular do supervisor ou líder responsável, com o contexto e a ação sugerida.</p></div>
+    </div>
+
+    <div class="pipeline" data-reveal>
+      <div class="pl-col">
+        <span class="pl-cap">Fontes de dados</span>
+        <div class="pl-src">WMS</div><div class="pl-src">ERP</div><div class="pl-src">Planilhas</div><div class="pl-src">Power BI</div>
+      </div>
+      <svg class="pl-wires" viewBox="0 0 200 200" preserveAspectRatio="none"><path d="M0 25 C100 25 100 100 200 100"/><path d="M0 75 C100 75 100 100 200 100"/><path d="M0 125 C100 125 100 100 200 100"/><path d="M0 175 C100 175 100 100 200 100"/></svg>
+      <div class="pl-core">
+        <div class="pl-core-in"><span data-logo></span><strong>OPM Vision</strong><small>+ IA de alertas</small></div>
+      </div>
+      <svg class="pl-wires" viewBox="0 0 200 200" preserveAspectRatio="none"><path d="M0 100 C100 100 100 40 200 40"/><path d="M0 100 C100 100 100 100 200 100"/><path d="M0 100 C100 100 100 160 200 160"/></svg>
+      <div class="pl-col">
+        <span class="pl-cap">Destinos</span>
+        <div class="pl-dst"><svg class="ic"><use href="#i-tv"/></svg> Vídeo wall da central</div>
+        <div class="pl-dst"><svg class="ic"><use href="#i-box"/></svg> TVs na operação</div>
+        <div class="pl-dst"><svg class="ic"><use href="#i-bell"/></svg> Celular dos líderes</div>
+      </div>
+    </div>
+
+    <div class="dash-more" data-reveal>
+      <div class="dm"><strong>Dashboards interativos</strong><span>Painéis sob medida para acompanhar produção, metas e equipes.</span></div>
+      <div class="dm"><strong>Indicadores produtivos</strong><span>Criação, reestruturação e acompanhamento dos seus controles e KPIs.</span></div>
+      <div class="dm"><strong>Vídeo wall de indicadores</strong><span>Indicadores em várias TVs ao mesmo tempo, alternando os painéis em tempo real.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONSULTORIA ===== -->
+<section class="section light" id="consultoria">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker" data-reveal>05 · Consultoria em processos e produtividade</span>
+      <h2 data-split>Medimos, redesenhamos e padronizamos. <em>E o ganho fica.</em></h2>
+    </div>
+    <div class="cons-grid">
+      <div class="cycle" id="cycle" data-reveal>
+        <svg class="cycle-ring" viewBox="0 0 400 400"><circle cx="200" cy="200" r="160"/><circle class="cycle-prog" cx="200" cy="200" r="160"/></svg>
+        <div class="cycle-orbit"><span></span></div>
+        <button class="cnode" data-c="0" style="--a:-90deg"><svg class="ic"><use href="#i-ruler"/></svg><span>Medir</span></button>
+        <button class="cnode" data-c="1" style="--a:0deg"><svg class="ic"><use href="#i-pen"/></svg><span>Desenhar</span></button>
+        <button class="cnode" data-c="2" style="--a:90deg"><svg class="ic"><use href="#i-mega"/></svg><span>Engajar</span></button>
+        <button class="cnode" data-c="3" style="--a:180deg"><svg class="ic"><use href="#i-refresh"/></svg><span>Melhorar</span></button>
+        <div class="cycle-center" id="cycleCenter"></div>
+      </div>
+
+      <div class="ba" data-reveal style="--d:.12s">
+        <div class="ba-head"><strong>Antes e depois</strong><span>Arraste para comparar a produtividade hora a hora</span></div>
+        <div class="ba-stage" id="baStage" data-cursor="Arraste">
+          <div class="ba-layer ba-before" id="baBefore"></div>
+          <div class="ba-layer ba-after" id="baAfter"></div>
+          <div class="ba-handle" id="baHandle"><span>⟷</span></div>
+          <span class="ba-tag l">Antes</span><span class="ba-tag r">Depois</span>
+        </div>
+        <div class="ba-legend"><span><i class="lg-meta"></i> Meta</span><span><i class="lg-b"></i> Antes: 82% da meta</span><span><i class="lg-a"></i> Depois: 107% da meta</span></div>
+        <p class="ba-note">Exemplo ilustrativo de projeto de medição e redesenho de processo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section class="section dark" id="facilities">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker" data-reveal>06 · Outros serviços</span>
+      <h2 data-split>Estrutura sempre funcionando, <em>sem você se preocupar.</em></h2>
+    </div>
+    <div class="fac-grid">
+      <article class="fac" data-reveal data-tilt>
+        <div class="fac-img"><img src="assets/img/eletrica.jpg" alt="Eletricista fazendo manutenção em quadro elétrico"></div>
+        <div class="fac-body">
+          <div class="fac-ic"><svg class="ic"><use href="#i-zap"/></svg></div>
+          <h3>Elétrica e manutenção</h3>
+          <p>Assumimos a elétrica da sua empresa ou loja, do preventivo ao chamado urgente.</p>
+          <ul><li>Iluminação</li><li>Quadros elétricos</li><li>Ar-condicionado</li><li>Chamados do dia a dia</li></ul>
+        </div>
+      </article>
+      <article class="fac" data-reveal data-tilt style="--d:.1s">
+        <div class="fac-img"><img src="assets/img/limpeza.jpg" alt="Profissional operando lavadora de piso em área industrial"></div>
+        <div class="fac-body">
+          <div class="fac-ic"><svg class="ic"><use href="#i-sparkle"/></svg></div>
+          <h3>Limpeza e conservação</h3>
+          <p>Equipes dimensionadas para o seu ambiente, com rotina, checklist e supervisão.</p>
+          <ul><li>Galpões</li><li>Fábricas</li><li>Escritórios</li><li>Lojas</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MÉTODO ===== -->
+<section class="section light" id="metodo">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker" data-reveal>07 · Como trabalhamos</span>
+      <h2 data-split>Organização e planejamento <em>em cada etapa.</em></h2>
+    </div>
+
+    <div class="steps" id="steps">
+      <div class="steps-line"><span id="stepsFill"></span></div>
+      <div class="step" data-step><div class="st-n">1</div><h3>Diagnóstico</h3><p>Entendemos a demanda, os turnos e as metas da sua operação.</p></div>
+      <div class="step" data-step><div class="st-n">2</div><h3>Seleção e treinamento</h3><p>Recrutamos e preparamos a equipe certa para cada função.</p></div>
+      <div class="step" data-step><div class="st-n">3</div><h3>Equipe no turno</h3><p>Colocamos as pessoas na operação no dia e horário combinados.</p></div>
+      <div class="step" data-step><div class="st-n">4</div><h3>Acompanhamento</h3><p>Medimos resultados e melhoramos o processo continuamente.</p></div>
+    </div>
+
+    <div class="plan" data-reveal>
+      <div class="plan-head">
+        <div><strong>Exemplo de cronograma de implantação</strong><span>Cada projeto começa com um plano claro, com datas e responsáveis.</span></div>
+        <div class="plan-legend"><span><i class="c1"></i>Planejar</span><span><i class="c2"></i>Executar</span><span><i class="c3"></i>Acompanhar</span></div>
+      </div>
+      <div class="gantt" id="gantt">
+        <div class="g-weeks"><span></span><span>Sem 1</span><span>Sem 2</span><span>Sem 3</span><span>Sem 4</span><span>Sem 5</span><span>Sem 6</span></div>
+        <div class="g-row"><span>Diagnóstico da operação</span><div class="g-track"><i class="c1" style="--s:0;--e:1.2"></i></div></div>
+        <div class="g-row"><span>Plano e metas acordadas</span><div class="g-track"><i class="c1" style="--s:.8;--e:1.8"></i></div></div>
+        <div class="g-row"><span>Seleção e treinamento</span><div class="g-track"><i class="c2" style="--s:1.2;--e:2.8"></i></div></div>
+        <div class="g-row"><span>Painel de indicadores no ar</span><div class="g-track"><i class="c2" style="--s:2;--e:3.2"></i></div></div>
+        <div class="g-row"><span>Equipe no turno</span><div class="g-track"><i class="c2" style="--s:2.8;--e:6"></i></div></div>
+        <div class="g-row"><span>Rituais de resultado e Kaizen</span><div class="g-track"><i class="c3" style="--s:3.2;--e:6"></i></div></div>
+      </div>
+    </div>
+
+    <div class="values">
+      <div class="val" data-reveal><svg class="ic"><use href="#i-users"/></svg><strong>Melhoria contínua</strong></div>
+      <div class="val" data-reveal style="--d:.06s"><svg class="ic"><use href="#i-chart"/></svg><strong>Inovação nos processos</strong></div>
+      <div class="val" data-reveal style="--d:.12s"><svg class="ic"><use href="#i-target"/></svg><strong>Gestão por indicadores</strong></div>
+      <div class="val" data-reveal style="--d:.18s"><svg class="ic"><use href="#i-clock"/></svg><strong>Compromisso com prazos</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTATO ===== -->
+<section class="section dark cta" id="contato">
+  <div class="cta-orb"></div>
+  <div class="container cta-grid">
+    <div>
+      <span class="kicker" data-reveal>08 · Contato</span>
+      <h2 class="cta-title" data-split>Vamos conversar sobre <em>a sua operação?</em></h2>
+      <p class="sec-sub" data-reveal>Conte o seu desafio. Em pouco tempo voltamos com um diagnóstico inicial e um caminho claro.</p>
+      <a class="cta-phone" href="tel:+5511957030196" data-magnetic data-reveal><svg class="ic"><use href="#i-phone"/></svg> (11) 95703-0196</a>
+      <a class="btn btn-whats" href="https://wa.me/5511957030196" target="_blank" rel="noopener" data-magnetic data-reveal><svg class="ic"><use href="#i-whats"/></svg> Chamar no WhatsApp</a>
+    </div>
+    <form class="form glass" id="form" data-reveal style="--d:.15s">
+      <h3>Solicite uma proposta</h3>
+      <label><span>Seu nome</span><input name="nome" required placeholder="Como podemos te chamar?"></label>
+      <label><span>Empresa</span><input name="empresa" placeholder="Nome da empresa"></label>
+      <div class="form-l">Tenho interesse em</div>
+      <div class="pick" id="pick">
+        <button type="button" class="chip-btn">Mão de obra</button>
+        <button type="button" class="chip-btn">Painel de indicadores</button>
+        <button type="button" class="chip-btn">Consultoria</button>
+        <button type="button" class="chip-btn">Elétrica e manutenção</button>
+        <button type="button" class="chip-btn">Limpeza</button>
+      </div>
+      <label><span>Mensagem</span><textarea name="msg" rows="3" placeholder="Conte um pouco sobre a sua operação"></textarea></label>
+      <button class="btn btn-orange full" type="submit" data-magnetic>Enviar pelo WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <a href="#topo" class="brand"><span data-logo></span><span class="brand-word">PM</span></a>
+      <p><b>O</b>peração, <b>P</b>rodutividade e <b>M</b>ão de Obra</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="#quem-somos">Quem somos</a><a href="#mao-de-obra">Mão de obra</a><a href="#painel">Painel de indicadores</a><a href="#consultoria">Consultoria</a><a href="#facilities">Facilities</a><a href="#contato">Contato</a>
+    </nav>
+    <div class="foot-contact"><a href="tel:+5511957030196">(11) 95703-0196</a></div>
+  </div>
+  <div class="container foot-bottom"><span>© 2026 OPM. Todos os direitos reservados.</span><span>Melhoria contínua · Inovação · Gestão por indicadores · Prazos</span></div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/painel.js"></script>
+</body>
+</html>
