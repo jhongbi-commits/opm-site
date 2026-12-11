@@ -236,11 +236,14 @@
   const ols = $$('[data-ol]');
   let olTimer, olIdx = 0, olUser = false;
   const setOl = i => { olIdx = i; ols.forEach((o, k) => o.classList.toggle('active', k === i)); };
+  let olHover;
   ols.forEach((o, i) => {
-    o.addEventListener('mouseenter', () => { olUser = true; setOl(i); });
+    // pequena espera para não trocar quando o mouse só passa por cima
+    o.addEventListener('mouseenter', () => { clearTimeout(olHover); olHover = setTimeout(() => { olUser = true; setOl(i); }, 220); });
+    o.addEventListener('mouseleave', () => clearTimeout(olHover));
     o.addEventListener('click', () => { olUser = true; setOl(i); });
   });
-  olTimer = setInterval(() => { if (!olUser) setOl((olIdx + 1) % 3); }, 4200);
+  olTimer = setInterval(() => { if (!olUser) setOl((olIdx + 1) % 3); }, 8000);
 
   /* ---------- Mão de obra ---------- */
   const tabs = $$('.mo-tab'), panels = $$('.mo-panel');
