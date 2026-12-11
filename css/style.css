@@ -787,3 +787,11 @@ html,body{overflow-x:clip}
   .cycle{width:calc(100% - 64px)}
   .pl-core{width:150px;height:150px}
 }
+
+/* ---------- E-mail no contato e rodapé ---------- */
+.cta-mail{display:flex;align-items:center;gap:12px;width:max-content;max-width:100%;margin-top:14px;font-size:clamp(16px,1.6vw,20px);font-weight:600;color:rgba(255,255,255,.85);transition:color .3s;overflow-wrap:anywhere}
+.cta-mail .ic{width:40px;height:40px;padding:9px;border-radius:12px;background:rgba(255,255,255,.1);color:var(--orange-2)}
+.cta-mail:hover{color:var(--orange-2)}
+.foot-contact{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.foot-contact .foot-mail{font-family:var(--f-body);font-weight:500;font-size:14px;color:rgba(255,255,255,.7)}
+@media (max-width:720px){.foot-contact{align-items:flex-start}}
